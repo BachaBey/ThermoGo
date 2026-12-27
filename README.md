@@ -2,6 +2,14 @@
 
 **Real-time temperature & battery monitoring for IoT sensor devices.**
 
+A smart monitor for vaccines, insulin and other temperature-sensitive medicines. This repository is the React Native app; the firmware, PCB and enclosure are in [ThermoGo-Documentation](https://github.com/BachaBey/ThermoGo-Documentation). 1st place, MedTech Project Day 2026.
+
+<p align="center">
+  <img src="docs/images/status.webp" width="30%" alt="Live temperature and battery">
+  <img src="docs/images/chart.webp" width="30%" alt="Temperature chart">
+  <img src="docs/images/alerts.webp" width="30%" alt="Alert history">
+</p>
+
 ---
 
 ## 📁 Project Structure
